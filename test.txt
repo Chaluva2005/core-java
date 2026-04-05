@@ -1,0 +1,57 @@
+1.what is java?
+  Java is a popular programming language and software platform used to build a wide range of applications like websites, mobile apps, desktop software, and enterprise systems.
+  
+2.how to java exicution?
+ create a one file  and exicution the program and next step is the save the program in classname.java and it is used to jdk version and is the normal run can the program and it is the using jdk and notepade++ and java save the program.
+  
+3.What is data type and explain data type?
+  A data type in Java defines what kind of data a variable can store and how much memory it uses.
+  there or 2 types 
+  *int:- Integer numbers
+  *float:-Decimal numbers
+  *double:-Large decimal
+  * char:-Single character
+  * boolean:-True/False
+  *byte:-Small integer
+  *short:-Medium integer
+  *long:-Large integer
+  
+4.What is variable explain types os variable?
+ A variable is a storage used to store data values in a program.
+ there or 3 typs
+  *Local:-Inside method
+  *Instance:-Inside class
+  *Static:-Inside class 
+  
+5.What is array is simple program code?
+  Array is maltiple values store can a single variable based an index.
+  
+  class Array{
+    public static void main(String[] args) {
+
+        int arr[] = {10, 20, 30, 40, 50};
+        for(int i = 0; i<arr; i++) {
+            System.out.println(arr[i]);
+        }
+    }
+}
+ 
+6.What is method explain types  overloding?
+  A method is a block of code that performs a specific task and is executed it is called method.
+
+7.what is constracter?
+ A constructor is a special type of method that is used to initialize objects.
+ 
+ class Test {
+
+    Test() 
+        System.out.println("Constructor is called");
+    }
+
+    public static void main(String[] args) {
+        Test t = new Test();
+    }
+}
+ 
+8.
+   
